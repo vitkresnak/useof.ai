@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>useof.ai: videos of what people made with AI</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A feed of videos: games, robots, toys, discoveries and films that people made with AI. Plus one free AI course a week.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Rubik:wght@800;900&display=swap">
+<link rel="canonical" href="https://useof.ai/"><meta property="og:title" content="You don’t need followers. You need an idea."><meta property="og:description" content="Videos of what people made with AI, and one free course a week."><meta property="og:url" content="https://useof.ai/"><meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:#ffd21f;color:#141210;color-scheme:light;font:500 17px/1.5 'Familjen Grotesk',Arial,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3,.logo{font-family:Rubik,Arial Black,sans-serif;margin:0;line-height:1.02;text-wrap:balance}
+.in{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}.logo{font-size:24px;font-weight:900;text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center;padding-bottom:0}
+h1{font-size:clamp(38px,5.4vw,68px);font-weight:900}.hero p{font-size:19px;max-width:34ch;margin:18px 0 22px}
+.go{display:inline-block;background:#141210;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}
+.hero svg{width:100%;display:block}
+
+#feed{background:#fff}.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start;padding-block:28px 64px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}button{font:700 16px 'Familjen Grotesk',Arial,sans-serif;min-height:44px;padding:0 16px;border:2px solid #141210;border-radius:12px;background:#fff;color:#141210;cursor:pointer}button[aria-pressed=true]{background:#141210;color:#fff}
+:focus-visible{outline:3px solid #1447e6;outline-offset:3px}
+.post{margin-bottom:44px;scroll-margin-top:16px}.top{display:flex;gap:12px;align-items:center;margin-bottom:12px}.av{width:48px;height:48px;border-radius:50%;flex:none;overflow:hidden}.av svg{width:100%;height:100%;display:block}.top b{display:block;line-height:1.2}.top span span{font-size:15px;color:#55504a}
+.post h2{font-size:clamp(24px,2.6vw,31px);font-weight:800;margin-bottom:8px}.post p{margin:0 0 14px;max-width:66ch}
+.fr{position:relative;border-radius:22px;padding:clamp(18px,3.4vw,38px) clamp(18px,5vw,64px)}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.v{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#141210}.v iframe,.v img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.v button{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;background:none;padding:0}.v button svg{width:74px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}.v button:hover svg{transform:translate(-50%,-50%) scale(1.08)}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;align-items:center}.act a{font-weight:700;margin-left:6px}
+.crs{background:#1447e6;color:#fff;border-radius:22px;padding:24px 26px;margin-bottom:44px}.crs h2,.crs h3{font-size:25px;font-weight:800;margin:4px 0 8px}.crs p{margin:0 0 16px}.crs a{display:inline-block;background:#ffd21f;color:#141210;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:12px}
+aside{position:sticky;top:20px}aside .crs{margin-bottom:22px}aside h3{font-size:19px}aside ul{list-style:none;padding:0;margin:10px 0 0}aside li a{display:block;padding:9px 0;text-decoration:none;border-top:1px solid #dcd8cc}aside li a:hover{text-decoration:underline}
+footer{padding-block:32px;font-size:15px}footer p{margin:0 0 8px;max-width:75ch}
+@media(max-width:940px){.cols{grid-template-columns:minmax(0,1fr)}aside{position:static;grid-row:1}aside .li{display:none}aside .crs{margin:0}}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero p{max-width:none}}@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}.fr{padding:20px 14px 24px}}
+.lead{padding-block:26px 10px}.lead h1{font-size:clamp(38px,6vw,76px);line-height:1;max-width:15ch;margin:0 0 14px}.lead>p{font-size:20px;max-width:56ch;margin:0 0 34px}
+.lead .fr{background:none!important;padding:0}.lead .post{margin-bottom:34px}.lead .top b+span{color:#141210}.lead .av{background:#141210!important;color:#ffd21f!important}
+.av{display:grid;place-items:center;font:800 22px Rubik,Arial,sans-serif}.fr{padding:clamp(12px,1.8vw,20px)}.v button svg{width:84px}
+</style></head><body>
+<header class="in"><a class="logo" translate="no" href="#top">useof.ai</a><span>As of 29 December 2026</span></header>
+<section class="in lead" id="top"><h1>You don’t need followers. You need an idea.</h1><p>Videos by people who imagined something and made it with AI. What they tried, what broke, what came out.</p><div id="first"></div></section>
+<main id="feed"><div class="in cols"><div><div class="bar" role="group" aria-label="Filter"></div><div id="list"></div></div><aside id="side"></aside></div></main>
+<footer class="in"><p>Videos belong to their authors and play from YouTube, which loads only after you press play. Saved videos stay on your device.</p><p>We are not affiliated with the people, games or companies shown. This page was made with Claude, an AI by Anthropic, whose head appears in the first post. </p></footer>
+<script>{
+const D=[
+{k:'Talk',c:'#ffd21f',n:'xQc and Dario Amodei',m:'December 2026',t:'Is it OK to shout at an AI?',p:'Streamer xQc builds a game live by shouting orders at a crowd of AI agents. Dario Amodei, head of Anthropic, said abusing a model “just says something weird about you”. xQc answered that it is only code and cannot be abused. Watch both and decide.',v:[['Z9L5lhWcxSc','xQc reacts to himself yelling at his AI workers'],['GZ5yON9Bhpk','Cleo Abram’s full interview with Dario Amodei']]},
+{k:'Games',c:'#ff9a3d',n:'STRADA: Passo Sera',m:'Game by LexnLin, video by MAZAVS',t:'A mountain drive that runs in a browser tab',p:'24 km of road, made with GPT-6.3 Astra. One of the most played AI-made games of the month.',v:[['Q7XCL_74_GE','STRADA gameplay']],u:['Play it yourself','https://vibegamer.io/game/strada-passo-sera']},
+{k:'Things',c:'#ff4f86',n:'Lukas Engstrom',m:'22 December 2026',t:'Ask for a candy slot machine, print it, pull the lever',p:'The first lever had too much friction, so he had it fixed and printed it again.',v:[['FfJDgpDqEoE','A 3D-printed candy slot machine']]},
+{k:'Robots',c:'#8fe3d0',n:'Ace Builder',m:'2026',t:'A 44-dollar desk robot that judges you',p:'A tiny computer, a camera, a face, a speaker and two motors. The opinions come from an AI.',v:[['0sdClJna3E0','A 44-dollar AI robot']]},
+{c4:1},
+{k:'Games',c:'#bfe3ff',n:'Manathos Arcade',m:'Vibe Jam 2026',t:'Seven winners from a contest of AI-made games',p:'First place went to capybaras delivering fruit on scooters.',v:[['8lqW8tec8VM','The 7 best games of Vibe Jam 2026']],u:['Ride a capybara','https://capybara-vibejam26.leocoout.dev']},
+{k:'Discoveries',c:'#7ec8ff',n:'CBS News',m:'March 2026',t:'He planned a cancer vaccine for his dog',p:'Paul Conyngham used ChatGPT and AlphaFold, and university scientists made the vaccine. Rosie’s biggest tumours shrank. It was not a cure, and she later died.',v:[['USEhHrY5ZEU','Paul Conyngham on CBS News']]},
+{k:'Films',c:'#7a2fd0',n:'Shestak',m:'Grand Prix, Astana AI Film Festival 2026',t:'A world where every lie shows on your face',p:'The short film that won the main prize in Astana.',v:[['VsRYr4tvJr8','The winning short film']]},
+{k:'Games',c:'#2fb36b',n:'Critical Creator',m:'December 2026',t:'One person, three months, a whole open world',p:'It began as a blank document.',v:[['btLfT5HY3-w','A 3D open-world game made with AI']]},
+{c4:1},
+{k:'Things',c:'#ffd21f',n:'Bart Slodyczka',m:'28 December 2026',t:'17 real objects that started as a sentence',p:'From a candy machine to a chess set hidden in a book.',v:[['R7zhBuCHYCg','People are making wild things']]},
+{k:'Discoveries',c:'#8fe3d0',n:'Stand-up Maths',m:'2026',t:'Has an AI discovered new maths?',p:'Matt Parker goes through what AI has really solved, including a 60-year-old problem cracked by an amateur.',v:[['ZJ8KThKAfbs','Has an AI discovered new maths?']]},
+{k:'Robots',c:'#ff9a3d',n:'Coding with Lewis',m:'July 2026',t:'Building a first robot from scratch',p:'His name is Bop and he has an NVIDIA computer for a brain.',v:[['Sf-nklw0ljQ','I built my first AI robot']]},
+{k:'Games',c:'#e0245e',n:'Jack Vincent',m:'December 2026',t:'Formula-style racing with nothing to install',p:'Browser GP was made by Gourav with Claude.',v:[['SaIqWsSCCGI','Browser GP']],u:['Race','https://vibegamer.io/game/browser-gp']},
+{c4:1},
+{k:'Things',c:'#bfe3ff',n:'NextWork',m:'2026',t:'They fixed a printer, a car and a heart lesson',p:'Fifteen people with real problems, including a free 3D heart for training doctors.',v:[['xrjZdNszMao','People are using Claude for wild things']]},
+{k:'Games',c:'#141c3a',n:'Silas AI',m:'26 December 2026',t:'The same game after a minute, an hour and a day',p:'A quick way to see what extra time buys.',v:[['yDRmM3rTV50','One minute, one hour, one day']]},
+{k:'Talk',c:'#ff4f86',n:'Code With Sahand',m:'December 2026',t:'18 more things people are building',p:'Can’t choose? Start with this mix.',v:[['aa6wJacGy48','18 more crazy things people are building']]}];
+const C=[['Elements of AI','What AI is and what it can’t do. No maths or programming needed. Free, from MinnaLearn and the University of Helsinki.','https://www.elementsofai.com/'],
+['OpenAI Academy','Free, self-paced courses on using AI at work and building with it.','https://academy.openai.com'],
+['AI Fluency','How to work with AI well and safely. Free, from Anthropic and two professors.','https://anthropic.skilljar.com/ai-fluency-framework-foundations'],
+['Hugging Face AI Agents Course','For people who already code: build an AI that does tasks for you. Free.','https://huggingface.co/learn/agents-course']];
+const wk=Math.floor((Date.now()/864e5+3)/7),cr=(i,h,l)=>{const c=C[(wk+i)%C.length];return `<section class="crs"><span>${l}</span><${h}>${c[0]}</${h}><p>${c[1]}</p><a href="${c[2]}" target="_blank" rel="noopener">Open the course</a></section>`};
+const id=d=>d.v[0][0];let S=[];try{S=JSON.parse(localStorage.useofai||'[]')}catch(e){}
+const $=q=>document.querySelector(q);let f='All';
+const vid=([i,t])=>`<div class="v"><img src="https://i.ytimg.com/vi/${i}/maxresdefault.jpg" alt="" loading="lazy" onload="if(this.naturalWidth<200)this.src=this.src.replace('maxres','hq')" onerror="this.onerror=null;this.src=this.src.replace('maxres','hq')"><button data-v="${i}" aria-label="Play: ${t}"><svg viewBox="0 0 74 52" aria-hidden="true"><rect width="74" height="52" rx="14" fill="#e0001b"/><path d="M30 15l20 11-20 11z" fill="#fff"/></svg></button></div>`;
+const post=d=>`<article class="post" id="p-${id(d)}"><div class="top"><span class="av" aria-hidden="true" style="background:${d.c};color:${['#7a2fd0','#141c3a','#e0245e'].includes(d.c)?'#fff':'#141210'}">${d.n[0]}</span><span><b>${d.n}</b><span>${d.m}</span></span></div><h2>${d.t}</h2><p>${d.p}</p><div class="fr" style="background:${d.c}"><div class="${d.v.length>1?'two':''}">${d.v.map(vid).join('')}</div></div><div class="act"><button data-s="${id(d)}" aria-pressed="${S.includes(id(d))}">${S.includes(id(d))?'Saved':'Save'}</button><button data-l="${id(d)}">Share</button>${d.u?`<a href="${d.u[1]}" target="_blank" rel="noopener">${d.u[0]}</a>`:''}<a href="https://www.youtube.com/watch?v=${id(d)}" target="_blank" rel="noopener">On YouTube</a></div></article>`;
+const draw=()=>{let n=1;const L=D.slice(f==='All'?1:0).filter(d=>d.c4?f==='All':f==='All'||d.k===f||(f==='Saved'&&S.includes(id(d))));$('#list').innerHTML=L.map(d=>d.c4?cr(n++,'h2','Learn something new'):post(d)).join('')||'<p>Nothing saved yet. Tap Save under a video and it will wait here, on this device.</p>';
+$('.bar').innerHTML=['All','Games','Things','Robots','Discoveries','Films','Talk','Saved'].map(k=>`<button data-f="${k}" aria-pressed="${k===f}">${k}</button>`).join('')};
+$('#side').innerHTML=cr(0,'h3','Course of the week')+`<div class="li"><h3>In the feed</h3><ul>${D.filter(d=>d.t).slice(1,8).map(d=>`<li><a href="#p-${id(d)}">${d.t}</a></li>`).join('')}</ul></div>`;
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const {v,s,l:k,f:g}=b.dataset;
+if(v)b.parentElement.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v}?autoplay=1&rel=0" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+if(s){S=S.includes(s)?S.filter(x=>x!==s):[...S,s];try{localStorage.useofai=JSON.stringify(S)}catch(e){}const y=S.includes(s);b.textContent=y?'Saved':'Save';b.setAttribute('aria-pressed',y);if(f==='Saved')draw()}
+if(k){const u=location.href.split('#')[0]+'#p-'+k;try{navigator.share?await navigator.share({title:'useof.ai',url:u}):(await navigator.clipboard.writeText(u),b.textContent='Link copied')}catch(e){}}
+if(g){f=g;draw();$(`[data-f="${g}"]`).focus()}});
+$('#first').innerHTML=post(D[0]);draw();if(location.hash.startsWith('#p-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}</script></body></html>
